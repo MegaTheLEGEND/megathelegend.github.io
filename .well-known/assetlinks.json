@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.megathelegend.uv5r",
+      "sha256_cert_fingerprints": ["CF:C3:40:45:3F:3E:DD:B2:D0:3D:54:8F:F2:5A:51:7B:98:20:9A:D1:00:72:23:E9:20:DD:DA:3C:2E:C9:43:EB"]
+    }
+  }
+]
